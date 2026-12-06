@@ -348,6 +348,10 @@
     {
       "date": "2026-12-06T12:35:39",
       "value": 9984.77
+    },
+    {
+      "date": "2026-12-06T14:40:40",
+      "value": 9984.77
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -402,7 +406,7 @@
     "day_pnl": 0.0,
     "max_loss_day": null,
     "budget_left": null,
-    "var95": 67.18025204616113,
+    "var95": 67.17310987833379,
     "max_loss_total": null,
     "invest_max": null,
     "halted_day": false,
@@ -414,135 +418,127 @@
   "last_signals": {
     "^FCHI": {
       "action": "ACHAT",
-      "score": 0.23417528330240944,
+      "score": 0.22263688917700292,
       "rsi": 65.40994911782542,
       "adx": 23.997341533130502
     },
     "^GDAXI": {
       "action": "ACHAT",
-      "score": 0.24667490134985692,
+      "score": 0.24667489533725165,
       "rsi": 56.20511963549609,
       "adx": 15.560441935379934
     },
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.49436368530277386,
+      "score": 0.5059946854189902,
       "rsi": 54.364310945960085,
       "adx": 14.365318593357154
     },
     "^IXIC": {
       "action": "ACHAT",
-      "score": -0.09691830507878865,
+      "score": -0.09716320510741995,
       "rsi": 51.75228023207252,
       "adx": 13.840569054713576
     },
     "^N225": {
       "action": "ACHAT",
-      "score": -0.2502116389654642,
+      "score": -0.25021164392602113,
       "rsi": 52.73428141670038,
       "adx": 16.12807306829462
     },
     "BTC-USD": {
       "action": "ACHAT",
-      "score": -0.3935600615106203,
-      "rsi": 23.456462972097356,
-      "adx": 45.2071098352811
+      "score": -0.38386335698689955,
+      "rsi": 23.48198251874608,
+      "adx": 45.203464185759856
     },
     "ETH-USD": {
       "action": "ACHAT",
-      "score": -0.5780979573055876,
-      "rsi": 29.665071203526495,
-      "adx": 41.41848546557479
+      "score": -0.5673319244505186,
+      "rsi": 29.671058243748348,
+      "adx": 41.41763017411453
     },
     "SOL-USD": {
       "action": "ACHAT",
-      "score": -0.5053957561114449,
-      "rsi": 32.70486714814106,
-      "adx": 36.86342523575084
+      "score": -0.4976511860029499,
+      "rsi": 32.34882212923384,
+      "adx": 36.91428880988044
     },
     "GC=F": {
       "action": "ACHAT",
-      "score": -0.40575794938193044,
+      "score": -0.3973578925091152,
       "rsi": 58.34685867142995,
       "adx": 21.036850256091697
     },
     "CL=F": {
       "action": "ACHAT",
-      "score": 0.10178638364515843,
+      "score": 0.09296279176024545,
       "rsi": 45.45551077875778,
       "adx": 18.704530086220842
     },
     "XLK": {
       "action": "ACHAT",
-      "score": -0.2848896418520031,
-      "rsi": 49.02286013952797,
-      "adx": 15.36299321073518
+      "score": -0.29145218680254303,
+      "rsi": 49.022860139538004,
+      "adx": 15.362993210045754
     },
     "XLV": {
       "action": "ACHAT",
-      "score": 0.7845363435856201,
-      "rsi": 63.370284415630145,
-      "adx": 22.411598676156824
+      "score": 0.7845363749843125,
+      "rsi": 63.37028441563027,
+      "adx": 22.41159867616296
     },
     "XLE": {
       "action": "ACHAT",
-      "score": 0.22904944147210216,
-      "rsi": 58.36907667386689,
-      "adx": 19.105756997653593
+      "score": 0.22190659959905198,
+      "rsi": 58.369076673871895,
+      "adx": 19.105756997831275
     },
     "XLF": {
       "action": "ACHAT",
-      "score": 0.6002069785528914,
-      "rsi": 56.935229249643534,
-      "adx": 17.572295849000092
+      "score": 0.6208113786701189,
+      "rsi": 56.93522924964357,
+      "adx": 17.572295849001573
     },
     "AAPL": {
       "action": "ACHAT",
       "score": 0.85,
-      "rsi": 51.768333770203064,
-      "adx": 16.073472620652346
+      "rsi": 51.76833377129993,
+      "adx": 16.073472712407135
     },
     "MSFT": {
       "action": "ACHAT",
-      "score": 0.2013509134742051,
-      "rsi": 26.37416858740069,
-      "adx": 24.073877064151766
+      "score": 0.20135077713147542,
+      "rsi": 26.374168593072085,
+      "adx": 24.07387701556997
     },
     "NVDA": {
       "action": "ACHAT",
-      "score": -0.5003221366801202,
-      "rsi": 37.27796651141932,
-      "adx": 28.079565935895772
+      "score": -0.49365550538791286,
+      "rsi": 37.27796651955441,
+      "adx": 28.079565802293548
     },
     "TLT": {
       "action": "ACHAT",
-      "score": 0.47772088754141534,
-      "rsi": 59.84883018846009,
-      "adx": 22.611541884444087
+      "score": 0.5007979101844001,
+      "rsi": 59.84882985032975,
+      "adx": 22.61153743373366
     },
     "IEF": {
       "action": "ACHAT",
-      "score": 0.5928141136197762,
-      "rsi": 67.39353210840429,
-      "adx": 33.68480932815592
+      "score": 0.592814051552867,
+      "rsi": 67.39353189185663,
+      "adx": 33.68480698455947
     },
     "SI=F": {
       "action": "ACHAT",
-      "score": -0.5573109109309288,
+      "score": -0.5273108761939138,
       "rsi": 55.44598610487796,
       "adx": 25.350135643245476
     }
   },
   "stop_alerted": [],
   "feed": [
-    {
-      "date": "2026-11-27T20:38",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : Marteau",
-      "text": "Longue m\u00e8che basse apr\u00e8s une baisse : les acheteurs ont rejet\u00e9 les plus bas. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
     {
       "date": "2026-11-27T20:38",
       "kind": "pattern",
@@ -2134,6 +2130,14 @@
       "title": "Nikkei 225 : Avalement baissier",
       "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
       "symbol": "^N225"
+    },
+    {
+      "date": "2026-12-06T14:40",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Nikkei 225 : Avalement baissier",
+      "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
+      "symbol": "^N225"
     }
   ],
   "cost_basis": {
@@ -2730,6 +2734,13 @@
     },
     {
       "date": "2026-12-06 12:35",
+      "oracle": 48,
+      "performance": 26,
+      "intelligence": 50,
+      "risk": 12
+    },
+    {
+      "date": "2026-12-06 14:40",
       "oracle": 48,
       "performance": 26,
       "intelligence": 50,
