@@ -1,5 +1,5 @@
 {
-  "cash": 5741.648107488675,
+  "cash": 5280.037237242931,
   "positions": {
     "AAPL": 1.6091062921344412,
     "XLV": 3.084323694653771,
@@ -9,7 +9,8 @@
     "^GSPC": 0.06598776232061558,
     "MSFT": 0.2895136766487917,
     "XLE": 9.424033886860919,
-    "^GDAXI": 0.015747916080507813
+    "^GDAXI": 0.015747916080507813,
+    "CL=F": 6.194967217180674
   },
   "start_value": 10000.0,
   "created": "2026-11-25T12:05:49",
@@ -393,6 +394,10 @@
     {
       "date": "2026-12-07T23:15:40",
       "value": 9968.22
+    },
+    {
+      "date": "2026-12-08T01:20:41",
+      "value": 9964.36
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -439,19 +444,19 @@
   },
   "troughs": {},
   "breaker": {
-    "drawdown": -0.005478042811256523,
+    "drawdown": -0.0058502860986874294,
     "factor": 1.0
   },
   "day": {
-    "date": "2026-12-07",
-    "start": 9975.75441911749,
+    "date": "2026-12-08",
+    "start": 9964.81989130125,
     "halted": false
   },
   "risk_budget": {
-    "day_pnl": -7.203362114407355,
+    "day_pnl": 0.0,
     "max_loss_day": null,
     "budget_left": null,
-    "var95": 64.88354016435277,
+    "var95": 58.81222215434782,
     "max_loss_total": null,
     "invest_max": null,
     "halted_day": false,
@@ -459,227 +464,74 @@
   },
   "last_leader": "donchian",
   "last_stress": 1.0,
-  "thermo_last": 54.5,
+  "thermo_last": 56.2,
   "last_signals": {
-    "^FCHI": {
-      "action": "ACHAT",
-      "score": 0.21106417923713577,
-      "rsi": 65.40994911782542,
-      "adx": 24.484667011881953
-    },
-    "^GDAXI": {
-      "action": "ACHAT",
-      "score": 0.25103413972491284,
-      "rsi": 56.20511963549609,
-      "adx": 15.335427459352239
-    },
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.5392683700423837,
-      "rsi": 46.589317393132895,
-      "adx": 13.826464780526944
+      "score": 0.5701716969416575,
+      "rsi": 46.43896263111234,
+      "adx": 13.076025337662706
     },
     "^IXIC": {
       "action": "ACHAT",
-      "score": -0.19670954932379073,
-      "rsi": 45.16122910085154,
-      "adx": 13.543209964969527
+      "score": -0.15965921603983949,
+      "rsi": 45.06179513445182,
+      "adx": 13.104369117201571
     },
     "^N225": {
       "action": "ACHAT",
-      "score": -0.3589255229372248,
-      "rsi": 52.11690600593554,
-      "adx": 15.278482992835794
+      "score": -0.34826701366959867,
+      "rsi": 46.01976703556578,
+      "adx": 14.855296447669591
     },
     "BTC-USD": {
       "action": "ACHAT",
-      "score": -0.5776986418437003,
-      "rsi": 27.263442961695205,
-      "adx": 45.16495619621555
+      "score": -0.5684116440006546,
+      "rsi": 24.899435370856466,
+      "adx": 45.9732547700423
     },
     "ETH-USD": {
       "action": "ACHAT",
-      "score": -0.5304339538899093,
-      "rsi": 31.174918992453783,
-      "adx": 41.18326671532158
+      "score": -0.48422273315222125,
+      "rsi": 29.20583077974061,
+      "adx": 41.45308170683138
     },
     "SOL-USD": {
       "action": "ACHAT",
-      "score": -0.525398134235484,
-      "rsi": 30.72604142416118,
-      "adx": 36.95363615898307
+      "score": -0.47077653526883445,
+      "rsi": 30.262041377893738,
+      "adx": 36.84810229742524
     },
     "GC=F": {
       "action": "ACHAT",
-      "score": -0.38215729419661965,
-      "rsi": 58.693728177922246,
-      "adx": 20.776179263216896
+      "score": -0.018587644756903554,
+      "rsi": 57.038344563430435,
+      "adx": 20.358010934429057
     },
     "CL=F": {
       "action": "ACHAT",
-      "score": -0.029701980991053603,
-      "rsi": 39.103753042650744,
-      "adx": 18.925098931112103
-    },
-    "XLK": {
-      "action": "ACHAT",
-      "score": -0.3207472224623798,
-      "rsi": 43.294474887419966,
-      "adx": 15.223568711125347
-    },
-    "XLV": {
-      "action": "ACHAT",
-      "score": 0.7341927267777525,
-      "rsi": 59.69761091167909,
-      "adx": 22.196143186671208
-    },
-    "XLE": {
-      "action": "ACHAT",
-      "score": 0.4805559517274198,
-      "rsi": 52.01461555506165,
-      "adx": 18.028862291566423
-    },
-    "XLF": {
-      "action": "ACHAT",
-      "score": 0.7476781351957363,
-      "rsi": 50.595260807770664,
-      "adx": 16.402169114567084
-    },
-    "AAPL": {
-      "action": "ACHAT",
-      "score": 0.6523979046177181,
-      "rsi": 54.90815895041141,
-      "adx": 15.626533083008008
-    },
-    "MSFT": {
-      "action": "ACHAT",
-      "score": 0.026457821285443207,
-      "rsi": 32.564543122159634,
-      "adx": 24.84509397068955
-    },
-    "NVDA": {
-      "action": "ACHAT",
-      "score": -0.6503609543055104,
-      "rsi": 32.38936433225378,
-      "adx": 28.589687626092307
-    },
-    "TLT": {
-      "action": "ACHAT",
-      "score": 0.44382944867191393,
-      "rsi": 55.79842455744456,
-      "adx": 21.824778256654874
-    },
-    "IEF": {
-      "action": "ACHAT",
-      "score": 0.6760256811344295,
-      "rsi": 59.45490461582277,
-      "adx": 32.62944980391005
+      "score": -0.0729370570320275,
+      "rsi": 38.45989281784293,
+      "adx": 19.186619652819363
     },
     "SI=F": {
       "action": "ACHAT",
-      "score": -0.4018611883819827,
-      "rsi": 51.688419813879506,
-      "adx": 23.17558462739672
+      "score": -0.36491374084247147,
+      "rsi": 50.91955470871647,
+      "adx": 21.694257290694146
     }
   },
-  "stop_alerted": [],
+  "stop_alerted": [
+    "AAPL",
+    "IEF",
+    "MSFT",
+    "TLT",
+    "XLE",
+    "XLF",
+    "XLV",
+    "^GDAXI"
+  ],
   "feed": [
-    {
-      "date": "2026-11-28T07:05",
-      "kind": "pattern",
-      "level": "info",
-      "title": "CAC 40 : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^FCHI"
-    },
-    {
-      "date": "2026-11-28T07:05",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : Marteau",
-      "text": "Longue m\u00e8che basse apr\u00e8s une baisse : les acheteurs ont rejet\u00e9 les plus bas. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
-    {
-      "date": "2026-11-28T07:05",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
-    {
-      "date": "2026-11-28T07:05",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nikkei 225 : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^N225"
-    },
-    {
-      "date": "2026-11-28T07:05",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Or : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "GC=F"
-    },
-    {
-      "date": "2026-11-28T11:27",
-      "kind": "pattern",
-      "level": "info",
-      "title": "CAC 40 : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^FCHI"
-    },
-    {
-      "date": "2026-11-28T11:27",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : Marteau",
-      "text": "Longue m\u00e8che basse apr\u00e8s une baisse : les acheteurs ont rejet\u00e9 les plus bas. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
-    {
-      "date": "2026-11-28T11:27",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
-    {
-      "date": "2026-11-28T11:27",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nikkei 225 : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^N225"
-    },
-    {
-      "date": "2026-11-28T11:27",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Or : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "GC=F"
-    },
-    {
-      "date": "2026-11-28T13:30",
-      "kind": "pattern",
-      "level": "info",
-      "title": "CAC 40 : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^FCHI"
-    },
-    {
-      "date": "2026-11-28T13:30",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : Marteau",
-      "text": "Longue m\u00e8che basse apr\u00e8s une baisse : les acheteurs ont rejet\u00e9 les plus bas. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
     {
       "date": "2026-11-28T13:30",
       "kind": "pattern",
@@ -2183,6 +2035,102 @@
       "title": "Argent m\u00e9tal : Avalement baissier",
       "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
       "symbol": "SI=F"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "rsi",
+      "level": "attention",
+      "title": "Bitcoin survendu",
+      "text": "RSI 25 : rebond technique possible",
+      "symbol": "BTC-USD"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "momentum",
+      "level": "info",
+      "title": "Or : la conviction s'affaiblit",
+      "text": "score -0.38 \u2192 -0.02",
+      "symbol": "GC=F"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Apple proche de son stop",
+      "text": "\u00e0 -3.1% du niveau de sortie automatique",
+      "symbol": "AAPL"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Secteur sant\u00e9 US proche de son stop",
+      "text": "\u00e0 -0.5% du niveau de sortie automatique",
+      "symbol": "XLV"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Obligations US 7-10 ans proche de son stop",
+      "text": "\u00e0 -1.0% du niveau de sortie automatique",
+      "symbol": "IEF"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Obligations US 20 ans proche de son stop",
+      "text": "\u00e0 -2.0% du niveau de sortie automatique",
+      "symbol": "TLT"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Secteur finance US proche de son stop",
+      "text": "\u00e0 -1.8% du niveau de sortie automatique",
+      "symbol": "XLF"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Microsoft proche de son stop",
+      "text": "\u00e0 -6.0% du niveau de sortie automatique",
+      "symbol": "MSFT"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "Secteur \u00e9nergie US proche de son stop",
+      "text": "\u00e0 -1.6% du niveau de sortie automatique",
+      "symbol": "XLE"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "stop",
+      "level": "attention",
+      "title": "DAX proche de son stop",
+      "text": "\u00e0 0.0% du niveau de sortie automatique",
+      "symbol": "^GDAXI"
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "thermo",
+      "level": "attention",
+      "title": "Thermom\u00e8tre de crise : stress (56/100)",
+      "text": "profil proche de 2000 \u00b7 Bulle Internet \u2014 Lente \u00e9rosion apr\u00e8s des exc\u00e8s. Les rebonds sont souvent des pi\u00e8ges tant que la tendance de fond est baissi\u00e8re.",
+      "symbol": null
+    },
+    {
+      "date": "2026-12-08T01:20",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Argent m\u00e9tal : Avalement baissier",
+      "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
+      "symbol": "SI=F"
     }
   ],
   "cost_basis": {
@@ -2194,7 +2142,8 @@
     "^GSPC": 441.4399551869797,
     "MSFT": 126.91820784012418,
     "XLE": 554.3588157247968,
-    "^GDAXI": 406.9167568426198
+    "^GDAXI": 406.9167568426198,
+    "CL=F": 461.610870245744
   },
   "score_history": [
     {
@@ -2861,6 +2810,13 @@
       "performance": 14,
       "intelligence": 43,
       "risk": 12
+    },
+    {
+      "date": "2026-12-08 01:20",
+      "oracle": 42,
+      "performance": 16,
+      "intelligence": 41,
+      "risk": 6
     }
   ],
   "last_summary": "2026-12-06",
