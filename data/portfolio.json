@@ -503,6 +503,10 @@
     {
       "date": "2026-12-13T01:16:12",
       "value": 9900.68
+    },
+    {
+      "date": "2026-12-13T03:20:40",
+      "value": 9900.68
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -569,7 +573,7 @@
     "day_pnl": 0.0,
     "max_loss_day": null,
     "budget_left": null,
-    "var95": 57.41390206714659,
+    "var95": 57.42352602956521,
     "max_loss_total": null,
     "invest_max": null,
     "halted_day": false,
@@ -577,125 +581,125 @@
   },
   "last_leader": "donchian",
   "last_stress": 1.0,
-  "thermo_last": 59.5,
+  "thermo_last": 59.4,
   "last_signals": {
     "^FCHI": {
       "action": "ACHAT",
-      "score": -0.021707610088099693,
+      "score": -0.008602518059268042,
       "rsi": 50.64181826764951,
       "adx": 20.38800187937575
     },
     "^GDAXI": {
       "action": "ACHAT",
-      "score": 0.06810099721664387,
+      "score": 0.06810394098355223,
       "rsi": 42.469181456323795,
       "adx": 13.631716038097911
     },
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.16472593224140852,
+      "score": 0.17809084509750372,
       "rsi": 43.38454353824646,
       "adx": 13.151487582190795
     },
     "^IXIC": {
       "action": "ACHAT",
-      "score": -0.15195076673921268,
+      "score": -0.15124254646566854,
       "rsi": 46.73805321162025,
       "adx": 11.87738601337869
     },
     "^N225": {
       "action": "ACHAT",
-      "score": -0.37329425291268775,
+      "score": -0.3732960401108142,
       "rsi": 40.64795983077435,
       "adx": 13.607205385747353
     },
     "BTC-USD": {
       "action": "ACHAT",
-      "score": -0.5390312721766284,
-      "rsi": 34.683596963743156,
-      "adx": 42.255452459778304
+      "score": -0.5318993354053909,
+      "rsi": 35.32570834355542,
+      "adx": 42.16372226266227
     },
     "ETH-USD": {
       "action": "ACHAT",
-      "score": -0.48604917313294144,
-      "rsi": 37.725159018904726,
-      "adx": 37.548027689905204
+      "score": -0.4809056849468861,
+      "rsi": 38.49170936752893,
+      "adx": 37.4385204972446
     },
     "SOL-USD": {
       "action": "ACHAT",
-      "score": -0.5660449498170929,
-      "rsi": 32.44889868663459,
-      "adx": 36.01606205949133
+      "score": -0.5615092427516926,
+      "rsi": 33.1529710669642,
+      "adx": 35.91548029087282
     },
     "GC=F": {
       "action": "ACHAT",
-      "score": -0.28361911187896094,
+      "score": -0.28374851589692507,
       "rsi": 54.68170903324419,
       "adx": 17.356496805506392
     },
     "CL=F": {
       "action": "ACHAT",
-      "score": -0.13601380979818534,
+      "score": -0.1397960701179876,
       "rsi": 31.482793175311755,
       "adx": 20.943997866621174
     },
     "XLK": {
       "action": "ACHAT",
-      "score": -0.3360548379739043,
-      "rsi": 45.61098937449525,
-      "adx": 13.365705213467248
+      "score": -0.3296286083079993,
+      "rsi": 45.610989374505635,
+      "adx": 13.365705213018138
     },
     "XLV": {
       "action": "ACHAT",
-      "score": 0.56677165872778,
-      "rsi": 47.73819565553433,
-      "adx": 18.635130049060624
+      "score": 0.5667754530334358,
+      "rsi": 47.73819565553429,
+      "adx": 18.635130049059068
     },
     "XLE": {
       "action": "ACHAT",
-      "score": 0.3038659070776606,
-      "rsi": 33.40785003599099,
-      "adx": 18.707972262343244
+      "score": 0.3011407271477946,
+      "rsi": 33.407850035996645,
+      "adx": 18.707972262227344
     },
     "XLF": {
       "action": "ACHAT",
-      "score": 0.37893302683162694,
-      "rsi": 38.162880159943896,
-      "adx": 17.001428253237997
+      "score": 0.3836490507137393,
+      "rsi": 38.16288016004429,
+      "adx": 17.001428250803638
     },
     "AAPL": {
       "action": "ACHAT",
-      "score": 0.7618914874597837,
-      "rsi": 42.64691785703274,
-      "adx": 16.47035215035597
+      "score": 0.7618946671500053,
+      "rsi": 42.646917857032875,
+      "adx": 16.470352150382272
     },
     "MSFT": {
       "action": "ACHAT",
-      "score": -0.049960747399379765,
-      "rsi": 34.22908282431676,
-      "adx": 25.25709122282308
+      "score": -0.04996525342867113,
+      "rsi": 34.229082822530245,
+      "adx": 25.257091255330838
     },
     "NVDA": {
       "action": "ACHAT",
-      "score": -0.6350088521353371,
-      "rsi": 34.89352365882738,
-      "adx": 29.818058724619508
+      "score": -0.6242992992980837,
+      "rsi": 34.89352365263147,
+      "adx": 29.818058815399386
     },
     "TLT": {
       "action": "ACHAT",
-      "score": 0.5174085458331569,
-      "rsi": 71.31958801518144,
-      "adx": 26.477864095954917
+      "score": 0.5298961804331482,
+      "rsi": 71.3195884204526,
+      "adx": 26.47786739171538
     },
     "IEF": {
       "action": "ACHAT",
-      "score": 0.601112214891561,
-      "rsi": 76.46032889824116,
-      "adx": 38.167345356673145
+      "score": 0.6511172838848375,
+      "rsi": 76.46032725375487,
+      "adx": 38.16733272807116
     },
     "SI=F": {
       "action": "ACHAT",
-      "score": -0.5600020431244475,
+      "score": -0.5600049726155597,
       "rsi": 43.83051353632843,
       "adx": 18.690109485541015
     }
@@ -711,14 +715,6 @@
     "^GDAXI"
   ],
   "feed": [
-    {
-      "date": "2026-11-29T23:10",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nikkei 225 : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "^N225"
-    },
     {
       "date": "2026-11-30T01:15",
       "kind": "pattern",
@@ -2310,6 +2306,14 @@
       "title": "Obligations US 20 ans : \u00c9toile filante",
       "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
       "symbol": "TLT"
+    },
+    {
+      "date": "2026-12-13T03:20",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Obligations US 20 ans : \u00c9toile filante",
+      "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
+      "symbol": "TLT"
     }
   ],
   "cost_basis": {
@@ -3175,6 +3179,13 @@
     },
     {
       "date": "2026-12-13 01:16",
+      "oracle": 36,
+      "performance": 4,
+      "intelligence": 43,
+      "risk": 12
+    },
+    {
+      "date": "2026-12-13 03:20",
       "oracle": 36,
       "performance": 4,
       "intelligence": 43,
