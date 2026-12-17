@@ -624,6 +624,10 @@
     {
       "date": "2026-12-17T19:55:35",
       "value": 9882.25
+    },
+    {
+      "date": "2026-12-17T22:00:34",
+      "value": 9881.39
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -682,7 +686,7 @@
   },
   "troughs": {},
   "breaker": {
-    "drawdown": -0.014087562211476223,
+    "drawdown": -0.014173444388853373,
     "factor": 1.0
   },
   "day": {
@@ -691,10 +695,10 @@
     "halted": false
   },
   "risk_budget": {
-    "day_pnl": 2.8237511483985145,
+    "day_pnl": 1.9629145787457674,
     "max_loss_day": null,
     "budget_left": null,
-    "var95": 72.17956239258608,
+    "var95": 72.08515578253355,
     "max_loss_total": null,
     "invest_max": null,
     "halted_day": false,
@@ -706,123 +710,123 @@
   "last_signals": {
     "^FCHI": {
       "action": "ACHAT",
-      "score": -0.07534497514418625,
+      "score": -0.07565105000232931,
       "rsi": 40.11608906187631,
       "adx": 18.8963467333055
     },
     "^GDAXI": {
       "action": "ACHAT",
-      "score": 0.06496648083958456,
+      "score": 0.06352077605225544,
       "rsi": 43.1759172250267,
       "adx": 15.403728558760267
     },
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.29783657830873655,
-      "rsi": 54.54158989665537,
-      "adx": 14.85171316326543
+      "score": 0.305440849431742,
+      "rsi": 55.0272910817432,
+      "adx": 14.921099046849404
     },
     "^IXIC": {
       "action": "ACHAT",
-      "score": 0.046255231907358654,
-      "rsi": 58.91965437510342,
-      "adx": 12.267798894344153
+      "score": 0.050035407633428806,
+      "rsi": 59.16556360501308,
+      "adx": 12.302928784331247
     },
     "^N225": {
       "action": "ACHAT",
-      "score": -0.1787506328461031,
-      "rsi": 46.14948298429412,
-      "adx": 12.550388577022723
+      "score": -0.1802048643872038,
+      "rsi": 45.824465664336145,
+      "adx": 12.596819622731005
     },
     "BTC-USD": {
       "action": "ACHAT",
-      "score": -0.5115722996614708,
-      "rsi": 35.61797728497672,
-      "adx": 40.35200740323362
+      "score": -0.5218613943622552,
+      "rsi": 35.819558952452056,
+      "adx": 40.32321002216572
     },
     "ETH-USD": {
       "action": "ACHAT",
-      "score": -0.5921441079001324,
-      "rsi": 45.61988898239484,
-      "adx": 34.2480067799413
+      "score": -0.5972805060178726,
+      "rsi": 45.68830862901418,
+      "adx": 34.238232544709966
     },
     "SOL-USD": {
       "action": "ACHAT",
-      "score": -0.7194750205614991,
-      "rsi": 38.93301459721114,
-      "adx": 35.724104237968945
+      "score": -0.718680007460739,
+      "rsi": 39.3088297610862,
+      "adx": 35.67041635741537
     },
     "GC=F": {
       "action": "ACHAT",
-      "score": -0.24861095892752444,
-      "rsi": 53.25670615654979,
-      "adx": 14.599287624139857
+      "score": -0.2619182660839287,
+      "rsi": 52.01368436236352,
+      "adx": 14.421713082113246
     },
     "CL=F": {
       "action": "ACHAT",
-      "score": -0.295436691238156,
-      "rsi": 49.277347893524464,
-      "adx": 22.42998702582374
+      "score": -0.2791998179080131,
+      "rsi": 48.999255892422845,
+      "adx": 22.46971445455254
     },
     "XLK": {
       "action": "ACHAT",
-      "score": -0.5333442701963043,
-      "rsi": 59.02512146775882,
-      "adx": 13.37045315500574
+      "score": -0.5169971755951971,
+      "rsi": 59.56239735595756,
+      "adx": 13.447206853003019
     },
     "XLV": {
       "action": "ACHAT",
-      "score": 0.4441601863807669,
-      "rsi": 45.26613348807644,
-      "adx": 17.047173868815463
+      "score": 0.4266521200472753,
+      "rsi": 46.74925468113691,
+      "adx": 16.835299412665677
     },
     "XLE": {
       "action": "ACHAT",
-      "score": 0.041705159396713806,
-      "rsi": 41.71729332965572,
-      "adx": 23.980375704026965
+      "score": 0.042483221843846126,
+      "rsi": 41.50778060423336,
+      "adx": 24.0103060933747
     },
     "XLF": {
       "action": "ACHAT",
-      "score": 0.16364251752889578,
-      "rsi": 46.03956525182286,
-      "adx": 20.628758347362314
+      "score": 0.16284400475415972,
+      "rsi": 46.16740545638372,
+      "adx": 20.610495462729606
     },
     "AAPL": {
       "action": "ACHAT",
-      "score": 0.33031052261184796,
-      "rsi": 36.276848241315754,
-      "adx": 20.86708028591546
+      "score": 0.3240607871630207,
+      "rsi": 35.784870428279476,
+      "adx": 20.93736283069083
     },
     "MSFT": {
       "action": "ACHAT",
-      "score": -0.1458662963933817,
-      "rsi": 41.97312830083865,
-      "adx": 28.147861304390428
+      "score": -0.15256139121020007,
+      "rsi": 41.34535161983433,
+      "adx": 28.237543687378164
     },
     "NVDA": {
       "action": "ACHAT",
-      "score": -0.8092758258202125,
-      "rsi": 49.897998671023736,
-      "adx": 28.72150514085276
+      "score": -0.7861639509333345,
+      "rsi": 49.72429397158088,
+      "adx": 28.74632003229979
     },
     "TLT": {
       "action": "ACHAT",
-      "score": 0.6473928009807854,
-      "rsi": 56.08490593544259,
-      "adx": 29.040758905687536
+      "score": 0.6170796616697539,
+      "rsi": 54.692021661643544,
+      "adx": 28.841777958976124
     },
     "IEF": {
       "action": "ACHAT",
-      "score": 0.7800740101838347,
-      "rsi": 65.38790352221845,
-      "adx": 40.80089380314211
+      "score": 0.7737901012840723,
+      "rsi": 63.608180485318805,
+      "adx": 40.5466413717374
     },
     "SI=F": {
       "action": "ACHAT",
-      "score": -0.4247607259993556,
-      "rsi": 50.702536813588026,
-      "adx": 17.360597905227827
+      "score": -0.45130300638504095,
+      "rsi": 49.61161307215001,
+      "adx": 17.315719350122393
     }
   },
   "stop_alerted": [
@@ -837,46 +841,6 @@
     "^GDAXI"
   ],
   "feed": [
-    {
-      "date": "2026-12-05T22:45",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Solana : Marteau",
-      "text": "Longue m\u00e8che basse apr\u00e8s une baisse : les acheteurs ont rejet\u00e9 les plus bas. Signal haussier pris en compte par le conseil.",
-      "symbol": "SOL-USD"
-    },
-    {
-      "date": "2026-12-06T00:50",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nikkei 225 : Avalement baissier",
-      "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
-      "symbol": "^N225"
-    },
-    {
-      "date": "2026-12-06T02:55",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nikkei 225 : Avalement baissier",
-      "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
-      "symbol": "^N225"
-    },
-    {
-      "date": "2026-12-06T05:00",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nikkei 225 : Avalement baissier",
-      "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
-      "symbol": "^N225"
-    },
-    {
-      "date": "2026-12-06T07:05",
-      "kind": "rsi",
-      "level": "attention",
-      "title": "Solana survendu",
-      "text": "RSI 24 : rebond technique possible",
-      "symbol": "SOL-USD"
-    },
     {
       "date": "2026-12-06T07:05",
       "kind": "pattern",
@@ -2436,6 +2400,46 @@
       "title": "Microsoft : \u00c9toile du matin",
       "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
       "symbol": "MSFT"
+    },
+    {
+      "date": "2026-12-17T22:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Nasdaq : \u00c9toile du matin",
+      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
+      "symbol": "^IXIC"
+    },
+    {
+      "date": "2026-12-17T22:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Bitcoin : Avalement haussier",
+      "text": "Une bougie verte englobe la rouge pr\u00e9c\u00e9dente apr\u00e8s une baisse. Signal haussier pris en compte par le conseil.",
+      "symbol": "BTC-USD"
+    },
+    {
+      "date": "2026-12-17T22:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Ethereum : Avalement haussier",
+      "text": "Une bougie verte englobe la rouge pr\u00e9c\u00e9dente apr\u00e8s une baisse. Signal haussier pris en compte par le conseil.",
+      "symbol": "ETH-USD"
+    },
+    {
+      "date": "2026-12-17T22:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Secteur \u00e9nergie US : \u00c9toile du matin",
+      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
+      "symbol": "XLE"
+    },
+    {
+      "date": "2026-12-17T22:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Microsoft : \u00c9toile du matin",
+      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
+      "symbol": "MSFT"
     }
   ],
   "cost_basis": {
@@ -3512,6 +3516,13 @@
     },
     {
       "date": "2026-12-17 19:55",
+      "oracle": 35,
+      "performance": 1,
+      "intelligence": 41,
+      "risk": 12
+    },
+    {
+      "date": "2026-12-17 22:00",
       "oracle": 35,
       "performance": 1,
       "intelligence": 41,
