@@ -1,11 +1,11 @@
 {
-  "cash": 5484.993283337812,
+  "cash": 5880.730602477241,
   "positions": {
     "AAPL": 1.6091062921344412,
     "XLV": 3.084323694653771,
     "IEF": 6.794380664589056,
     "TLT": 7.812124100097418,
-    "XLF": 10.232134447665194,
+    "XLF": 2.3966144450912563,
     "^GSPC": 0.07172663249949225,
     "MSFT": 0.2895136766487917,
     "XLE": 2.5606257611115537,
@@ -660,6 +660,10 @@
     {
       "date": "2026-12-18T23:55:41",
       "value": 9936.69
+    },
+    {
+      "date": "2026-12-19T02:00:42",
+      "value": 9890.5
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -718,19 +722,19 @@
   },
   "troughs": {},
   "breaker": {
-    "drawdown": -0.008656236862513267,
+    "drawdown": -0.01322504598447749,
     "factor": 1.0
   },
   "day": {
-    "date": "2026-12-18",
-    "start": 9893.770614041816,
+    "date": "2026-12-19",
+    "start": 9890.899280576428,
     "halted": false
   },
   "risk_budget": {
-    "day_pnl": 42.92394201625575,
+    "day_pnl": 0.0,
     "max_loss_day": null,
     "budget_left": null,
-    "var95": 76.95893301380511,
+    "var95": 73.75272710745219,
     "max_loss_total": null,
     "invest_max": null,
     "halted_day": false,
@@ -738,127 +742,127 @@
   },
   "last_leader": "donchian",
   "last_stress": 1.0,
-  "thermo_last": 52.2,
+  "thermo_last": 51.5,
   "last_signals": {
     "^FCHI": {
       "action": "ACHAT",
-      "score": -0.0696935396842154,
-      "rsi": 40.11608906187631,
-      "adx": 18.95859495780135
+      "score": -0.11530336631181913,
+      "rsi": 40.1160890618763,
+      "adx": 19.016396880547497
     },
     "^GDAXI": {
       "action": "ACHAT",
-      "score": 0.023905528901995918,
+      "score": 0.06355166435941852,
       "rsi": 43.1759172250267,
-      "adx": 15.278331200987862
+      "adx": 15.161890797342057
     },
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.38220758349769046,
-      "rsi": 60.94530120975511,
-      "adx": 15.63827683827497
+      "score": 0.3790185374637233,
+      "rsi": 59.40688237113209,
+      "adx": 15.661021434456861
     },
     "^IXIC": {
       "action": "ACHAT",
-      "score": 0.15048598464936083,
-      "rsi": 64.41614726333167,
-      "adx": 13.64170213483313
+      "score": 0.11109788094799602,
+      "rsi": 63.312289071908644,
+      "adx": 14.422620252939149
     },
     "^N225": {
       "action": "ACHAT",
-      "score": -0.5397246742273538,
-      "rsi": 56.64961113881162,
-      "adx": 12.888002067450907
+      "score": -0.3795070531846267,
+      "rsi": 55.441903772559456,
+      "adx": 12.584639236659047
     },
     "BTC-USD": {
       "action": "ACHAT",
-      "score": -0.7213005948790431,
-      "rsi": 36.17979412653773,
-      "adx": 39.78926364891953
+      "score": -0.6828969940449475,
+      "rsi": 39.66258404778725,
+      "adx": 38.89868826057858
     },
     "ETH-USD": {
       "action": "ACHAT",
-      "score": -0.7183744474469371,
-      "rsi": 48.88206945201356,
-      "adx": 32.49186287917198
+      "score": -0.6582964934091372,
+      "rsi": 52.2101383977952,
+      "adx": 31.52567398449615
     },
     "SOL-USD": {
       "action": "ACHAT",
-      "score": -0.6441464474975036,
-      "rsi": 39.87274917994511,
-      "adx": 35.07540712954304
+      "score": -0.7527455342663648,
+      "rsi": 43.990688295546946,
+      "adx": 34.07123736926759
     },
     "GC=F": {
       "action": "ACHAT",
-      "score": -0.25545359540976753,
-      "rsi": 49.87912164305361,
-      "adx": 13.793679404562562
+      "score": -0.24903317783676776,
+      "rsi": 48.3581314891325,
+      "adx": 13.244733234370537
     },
     "CL=F": {
       "action": "ACHAT",
-      "score": -0.11591409349511865,
-      "rsi": 51.486735405657726,
-      "adx": 21.33422132740149
+      "score": 0.05427966764185482,
+      "rsi": 50.13453864477297,
+      "adx": 19.65019514213118
     },
     "XLK": {
       "action": "ACHAT",
-      "score": -0.3738935530355186,
-      "rsi": 62.99653173576183,
-      "adx": 14.453188757013216
+      "score": -0.3085028993250051,
+      "rsi": 59.03860051154053,
+      "adx": 14.187015083282493
     },
     "XLV": {
       "action": "ACHAT",
-      "score": 0.6667841882912217,
-      "rsi": 50.09352529962433,
-      "adx": 15.295588886034421
+      "score": 0.6386997127498129,
+      "rsi": 46.79517714171304,
+      "adx": 15.073601805182273
     },
     "XLE": {
       "action": "ACHAT",
-      "score": 0.2181272928691633,
-      "rsi": 51.469291657319594,
-      "adx": 22.23654785525512
+      "score": 0.10891334110477517,
+      "rsi": 41.91039250192742,
+      "adx": 22.682086385011942
     },
     "XLF": {
       "action": "ACHAT",
-      "score": 0.25747651869732946,
-      "rsi": 53.91255928509822,
-      "adx": 19.36864985920013
+      "score": 0.13559643822501938,
+      "rsi": 46.26408902893108,
+      "adx": 18.495443498432635
     },
     "AAPL": {
       "action": "ACHAT",
-      "score": 0.6826478766439122,
-      "rsi": 51.2738989357121,
-      "adx": 19.232270572330762
+      "score": 0.49531904372267976,
+      "rsi": 36.842918443094284,
+      "adx": 21.314460591385966
     },
     "MSFT": {
       "action": "ACHAT",
-      "score": 0.11116161239915823,
-      "rsi": 49.69706493851199,
-      "adx": 26.08378070570896
+      "score": 0.06104457040820538,
+      "rsi": 41.625612620176206,
+      "adx": 26.48769740499273
     },
     "NVDA": {
       "action": "ACHAT",
-      "score": -0.7565487131800696,
-      "rsi": 52.95517881769873,
-      "adx": 27.116237700651233
+      "score": -0.670072258657628,
+      "rsi": 49.66577478365874,
+      "adx": 24.87943246369268
     },
     "TLT": {
       "action": "ACHAT",
-      "score": 0.6059040995753696,
-      "rsi": 56.374776074432965,
-      "adx": 28.273191707779294
+      "score": 0.7159203823492022,
+      "rsi": 54.217057929937496,
+      "adx": 26.569887195637907
     },
     "IEF": {
       "action": "ACHAT",
-      "score": 0.6646364597250136,
-      "rsi": 66.67059709681772,
-      "adx": 40.98015128193326
+      "score": 0.7526573415522257,
+      "rsi": 61.95420547768906,
+      "adx": 39.13509748654462
     },
     "SI=F": {
       "action": "ACHAT",
-      "score": -0.4704897771739484,
-      "rsi": 48.4445564971401,
-      "adx": 16.34087757857314
+      "score": -0.4348466996830004,
+      "rsi": 47.51741549697389,
+      "adx": 15.651315058108997
     }
   },
   "stop_alerted": [
@@ -873,38 +877,6 @@
     "^GDAXI"
   ],
   "feed": [
-    {
-      "date": "2026-12-08T01:20",
-      "kind": "thermo",
-      "level": "attention",
-      "title": "Thermom\u00e8tre de crise : stress (56/100)",
-      "text": "profil proche de 2000 \u00b7 Bulle Internet \u2014 Lente \u00e9rosion apr\u00e8s des exc\u00e8s. Les rebonds sont souvent des pi\u00e8ges tant que la tendance de fond est baissi\u00e8re.",
-      "symbol": null
-    },
-    {
-      "date": "2026-12-08T01:20",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Argent m\u00e9tal : Avalement baissier",
-      "text": "Une bougie rouge englobe la verte pr\u00e9c\u00e9dente apr\u00e8s une hausse. Signal baissier pris en compte par le conseil.",
-      "symbol": "SI=F"
-    },
-    {
-      "date": "2026-12-08T03:25",
-      "kind": "pattern",
-      "level": "info",
-      "title": "CAC 40 : \u00c9toile filante",
-      "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
-      "symbol": "^FCHI"
-    },
-    {
-      "date": "2026-12-08T03:25",
-      "kind": "pattern",
-      "level": "info",
-      "title": "DAX : \u00c9toile filante",
-      "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
-      "symbol": "^GDAXI"
-    },
     {
       "date": "2026-12-08T03:25",
       "kind": "pattern",
@@ -2472,6 +2444,38 @@
       "title": "Nvidia : Trois soldats blancs",
       "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
       "symbol": "NVDA"
+    },
+    {
+      "date": "2026-12-19T02:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "S&P 500 : Trois soldats blancs",
+      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
+      "symbol": "^GSPC"
+    },
+    {
+      "date": "2026-12-19T02:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Nasdaq : Trois soldats blancs",
+      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
+      "symbol": "^IXIC"
+    },
+    {
+      "date": "2026-12-19T02:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Secteur \u00e9nergie US : \u00c9toile du matin",
+      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
+      "symbol": "XLE"
+    },
+    {
+      "date": "2026-12-19T02:00",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Microsoft : \u00c9toile du matin",
+      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
+      "symbol": "MSFT"
     }
   ],
   "cost_basis": {
@@ -2479,7 +2483,7 @@
     "XLV": 521.145625,
     "IEF": 569.5346823425011,
     "TLT": 582.3159197418865,
-    "XLF": 523.6592565854379,
+    "XLF": 122.65371854303396,
     "^GSPC": 468.5769308040308,
     "MSFT": 126.91820784012418,
     "XLE": 150.62609934194916,
@@ -3615,8 +3619,15 @@
       "performance": 21,
       "intelligence": 41,
       "risk": 13
+    },
+    {
+      "date": "2026-12-19 02:00",
+      "oracle": 38,
+      "performance": 10,
+      "intelligence": 41,
+      "risk": 12
     }
   ],
   "last_summary": "2026-12-16",
-  "realized_pnl": -80.68900365606248
+  "realized_pnl": -85.95722255903763
 }
