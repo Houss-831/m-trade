@@ -1,1 +1,1 @@
-{"at": "2026-12-23T02:05:30+00:00", "cash": 8621.49808877089, "start": 10000.0, "positions": [{"symbol": "^GSPC", "name": "S&P 500", "price": 7315.8798828125, "value": 490.53, "pnl": 21.95}, {"symbol": "XLE", "name": "Secteur énergie US", "price": 61.439998626708984, "value": 839.32, "pnl": 1.02}], "value": 9951.35, "live": true}
+{"at": "2026-12-23T02:20:30+00:00", "cash": 8907.585012441494, "start": 10000.0, "positions": [{"symbol": "^GSPC", "name": "S&P 500", "price": 7315.8798828125, "value": 1030.01, "pnl": 21.37}], "value": 9937.6, "live": true}
