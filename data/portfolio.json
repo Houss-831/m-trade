@@ -797,6 +797,10 @@
     {
       "date": "2026-12-23T06:35:38",
       "value": 9944.07
+    },
+    {
+      "date": "2026-12-23T08:40:36",
+      "value": 9944.07
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -839,157 +843,133 @@
   },
   "last_leader": "bollinger",
   "last_stress": 1.0,
-  "thermo_last": 42.2,
+  "thermo_last": 41.5,
   "last_signals": {
     "^FCHI": {
       "action": "NEUTRE",
-      "score": -0.27360006225624345,
-      "rsi": 52.98805284358367,
-      "adx": 14.209263565479908
+      "score": -0.034307614427170285,
+      "rsi": 59.60148156509088,
+      "adx": 15.154039097123794
     },
     "^GDAXI": {
       "action": "NEUTRE",
-      "score": 0.09037771596659308,
-      "rsi": 56.370949804913245,
-      "adx": 12.55554373388417
+      "score": 0.0777247727094783,
+      "rsi": 62.62441735706804,
+      "adx": 13.448896241334856
     },
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.42661004290068966,
+      "score": 0.42961443784849973,
       "rsi": 62.64991746768923,
       "adx": 17.698897017366
     },
     "^IXIC": {
       "action": "NEUTRE",
-      "score": 0.1429981521730738,
+      "score": 0.14055534026479527,
       "rsi": 65.23143471950902,
       "adx": 18.284196876083747
     },
     "^N225": {
       "action": "NEUTRE",
-      "score": -0.06406628620006861,
-      "rsi": 55.730198155622,
-      "adx": 15.366447277242829
+      "score": -0.06543981475635169,
+      "rsi": 55.213459109089946,
+      "adx": 15.292627413452536
     },
     "BTC-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.5490290484207307,
-      "rsi": 43.16328056375982,
-      "adx": 34.61566805795209
+      "score": -0.4289554877676567,
+      "rsi": 43.315009046983576,
+      "adx": 33.37026839941886
     },
     "ETH-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.48235595175280654,
-      "rsi": 49.39613486440932,
-      "adx": 23.806690540523032
+      "score": -0.4838821130357946,
+      "rsi": 49.063847575968964,
+      "adx": 23.457473089071087
     },
     "SOL-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.39340029986107977,
-      "rsi": 42.90624745493415,
-      "adx": 28.68039426341666
+      "score": -0.40229995722768824,
+      "rsi": 44.55636257736131,
+      "adx": 27.69340519134385
     },
     "GC=F": {
       "action": "NEUTRE",
-      "score": -0.111946726619606,
-      "rsi": 43.99482178256648,
-      "adx": 12.164173206544898
+      "score": -0.06273827386808571,
+      "rsi": 45.59976097269419,
+      "adx": 11.934896179383799
     },
     "CL=F": {
       "action": "NEUTRE",
-      "score": 0.020862206529353527,
-      "rsi": 58.98333282693335,
-      "adx": 18.04831356060952
+      "score": 0.021889110847703636,
+      "rsi": 56.219835979225834,
+      "adx": 17.653528296651306
     },
     "XLK": {
       "action": "NEUTRE",
-      "score": -0.07406018100586272,
-      "rsi": 63.374113787006266,
-      "adx": 17.877119698180962
+      "score": -0.09474580688237633,
+      "rsi": 63.37411379129002,
+      "adx": 17.87711979827063
     },
     "XLV": {
       "action": "ACHAT",
-      "score": 0.4932780186103831,
-      "rsi": 52.5104300522262,
-      "adx": 12.175162600178492
+      "score": 0.4920785776521989,
+      "rsi": 52.51043005222478,
+      "adx": 12.175162600188594
     },
     "XLE": {
       "action": "NEUTRE",
-      "score": 0.3237503669957132,
-      "rsi": 56.46591508472663,
-      "adx": 17.763418549086115
+      "score": 0.3240075847794946,
+      "rsi": 56.46591511775112,
+      "adx": 17.763419294073735
     },
     "XLF": {
       "action": "NEUTRE",
-      "score": 0.27775189607008127,
-      "rsi": 56.0074681905089,
-      "adx": 15.751100323849967
+      "score": 0.2811410377678911,
+      "rsi": 56.007468205881985,
+      "adx": 15.751100685128167
     },
     "AAPL": {
       "action": "ACHAT",
-      "score": 0.5550708048786573,
-      "rsi": 56.42111326270439,
-      "adx": 15.867325014235373
+      "score": 0.5532870966048063,
+      "rsi": 56.42111326346732,
+      "adx": 15.86732504274675
     },
     "MSFT": {
       "action": "NEUTRE",
-      "score": 0.0710862618547968,
-      "rsi": 53.36727356282318,
-      "adx": 19.714328053445012
+      "score": 0.07146888153601545,
+      "rsi": 53.367273562822895,
+      "adx": 19.714328053417365
     },
     "NVDA": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.6122527740970397,
+      "score": -0.6109347386305721,
       "rsi": 53.183614958757026,
       "adx": 20.40631678171699
     },
     "TLT": {
       "action": "ACHAT",
-      "score": 0.40140225424196435,
-      "rsi": 55.0509859382262,
-      "adx": 22.237005957239205
+      "score": 0.4118711336775419,
+      "rsi": 55.05098600191586,
+      "adx": 22.237007478691154
     },
     "IEF": {
       "action": "ACHAT",
-      "score": 0.5983905846152093,
-      "rsi": 64.18816565279766,
-      "adx": 36.54266897497543
+      "score": 0.5997876828299574,
+      "rsi": 64.1881650175257,
+      "adx": 36.54266364867188
     },
     "SI=F": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.36920129511538735,
-      "rsi": 40.80670830778445,
-      "adx": 15.844431047540072
+      "score": -0.3746640778767129,
+      "rsi": 42.645278144173105,
+      "adx": 15.581778213770264
     }
   },
   "stop_alerted": [
     "^GSPC"
   ],
   "feed": [
-    {
-      "date": "2026-12-17T19:55",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Bitcoin : Avalement haussier",
-      "text": "Une bougie verte englobe la rouge pr\u00e9c\u00e9dente apr\u00e8s une baisse. Signal haussier pris en compte par le conseil.",
-      "symbol": "BTC-USD"
-    },
-    {
-      "date": "2026-12-17T19:55",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Ethereum : Avalement haussier",
-      "text": "Une bougie verte englobe la rouge pr\u00e9c\u00e9dente apr\u00e8s une baisse. Signal haussier pris en compte par le conseil.",
-      "symbol": "ETH-USD"
-    },
-    {
-      "date": "2026-12-17T19:55",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Secteur \u00e9nergie US : \u00c9toile du matin",
-      "text": "Rouge, petite ind\u00e9cision, puis forte verte : retournement haussier en trois temps. Signal haussier pris en compte par le conseil.",
-      "symbol": "XLE"
-    },
     {
       "date": "2026-12-17T19:55",
       "kind": "pattern",
@@ -2565,6 +2545,30 @@
       "title": "Apple : Trois soldats blancs",
       "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
       "symbol": "AAPL"
+    },
+    {
+      "date": "2026-12-23T08:40",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Or : Marteau",
+      "text": "Longue m\u00e8che basse apr\u00e8s une baisse : les acheteurs ont rejet\u00e9 les plus bas. Signal haussier pris en compte par le conseil.",
+      "symbol": "GC=F"
+    },
+    {
+      "date": "2026-12-23T08:40",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Secteur \u00e9nergie US : Trois soldats blancs",
+      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
+      "symbol": "XLE"
+    },
+    {
+      "date": "2026-12-23T08:40",
+      "kind": "pattern",
+      "level": "info",
+      "title": "Apple : Trois soldats blancs",
+      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
+      "symbol": "AAPL"
     }
   ],
   "cost_basis": {
@@ -3953,6 +3957,13 @@
     {
       "date": "2026-12-23 06:35",
       "oracle": 44,
+      "performance": 23,
+      "intelligence": 41,
+      "risk": 11
+    },
+    {
+      "date": "2026-12-23 08:40",
+      "oracle": 43,
       "performance": 23,
       "intelligence": 41,
       "risk": 11
