@@ -1009,15 +1009,19 @@
     {
       "date": "2026-12-28T11:53:11",
       "value": 9959.04
+    },
+    {
+      "date": "2026-12-28T13:55:39",
+      "value": 9961.31
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
   "peaks": {
-    "^GSPC": 6961.295066689671,
-    "AAPL": 323.71997106750695,
-    "XLV": 169.95601783240076,
-    "XLF": 52.537649137813716,
-    "XLE": 58.137922342000245
+    "^GSPC": 6962.038344666418,
+    "AAPL": 323.8582292064436,
+    "XLV": 170.02860465072123,
+    "XLF": 52.56008753594512,
+    "XLE": 58.16275257078762
   },
   "cooldown": {},
   "tp": {
@@ -1039,7 +1043,7 @@
   },
   "troughs": {},
   "breaker": {
-    "drawdown": -0.006426781980780061,
+    "drawdown": -0.00620021419475747,
     "factor": 1.0
   },
   "day": {
@@ -1048,7 +1052,7 @@
     "halted": false
   },
   "risk_budget": {
-    "day_pnl": 5.165930605920948,
+    "day_pnl": 7.436923746407047,
     "max_loss_day": null,
     "budget_left": null,
     "var95": null,
@@ -1059,61 +1063,61 @@
   },
   "last_leader": "donchian",
   "last_stress": 1.0,
-  "thermo_last": 33.3,
+  "thermo_last": 33.1,
   "last_signals": {
     "^FCHI": {
       "action": "NEUTRE",
-      "score": 0.3098032726446703,
-      "rsi": 64.3302447388044,
-      "adx": 19.7314303628456
+      "score": 0.295155382285237,
+      "rsi": 64.75279041407418,
+      "adx": 19.791794030741286
     },
     "^GDAXI": {
-      "action": "NEUTRE",
-      "score": 0.3174033382058703,
-      "rsi": 65.20783085834407,
-      "adx": 19.101788817843186
+      "action": "ACHAT",
+      "score": 0.4341139009316352,
+      "rsi": 66.29812085557268,
+      "adx": 19.25754453173299
     },
     "^N225": {
       "action": "NEUTRE",
-      "score": 0.08619742634722613,
-      "rsi": 50.38131055662102,
-      "adx": 12.96882196169141
+      "score": 0.0872159637051958,
+      "rsi": 50.46963749277392,
+      "adx": 12.981440095427539
     },
     "BTC-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.4569740517764197,
-      "rsi": 46.10857086884053,
-      "adx": 24.046434685368503
+      "score": -0.4272250197130562,
+      "rsi": 47.29628037833662,
+      "adx": 23.876761898297634
     },
     "ETH-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.39782228519750673,
-      "rsi": 49.074737968175114,
-      "adx": 18.140760805772686
+      "score": -0.3963437340528459,
+      "rsi": 50.133474678012604,
+      "adx": 18.027648326656646
     },
     "SOL-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.5481225844868377,
-      "rsi": 43.74963096358936,
-      "adx": 20.90596736557668
+      "score": -0.5458820623271101,
+      "rsi": 44.76263063008824,
+      "adx": 20.76125312750541
     },
     "GC=F": {
       "action": "NEUTRE",
-      "score": -0.1276326076035436,
-      "rsi": 44.185564280872015,
-      "adx": 9.847345403280794
+      "score": -0.13667526831142104,
+      "rsi": 43.591711680524924,
+      "adx": 9.932181489044664
     },
     "CL=F": {
       "action": "NEUTRE",
-      "score": -0.20003252841880206,
-      "rsi": 51.0201807901648,
-      "adx": 11.80750374810805
+      "score": -0.0824990213695339,
+      "rsi": 50.4020316830134,
+      "adx": 11.719196732800707
     },
     "SI=F": {
-      "action": "NEUTRE",
-      "score": -0.3289204079410312,
-      "rsi": 45.24860103482856,
-      "adx": 12.526188090801266
+      "action": "\u00c9VITER / SORTIR",
+      "score": -0.38177146135318585,
+      "rsi": 45.18365587280615,
+      "adx": 12.53546597109018
     }
   },
   "stop_alerted": [
@@ -1124,22 +1128,6 @@
     "^GSPC"
   ],
   "feed": [
-    {
-      "date": "2026-12-20T14:24",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Secteur technologie US : Trois soldats blancs",
-      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
-      "symbol": "XLK"
-    },
-    {
-      "date": "2026-12-20T14:24",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Secteur \u00e9nergie US : Trois soldats blancs",
-      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
-      "symbol": "XLE"
-    },
     {
       "date": "2026-12-20T14:24",
       "kind": "pattern",
@@ -2723,6 +2711,22 @@
       "title": "DAX : \u00c9toile filante",
       "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
       "symbol": "^GDAXI"
+    },
+    {
+      "date": "2026-12-28T13:55",
+      "kind": "decision",
+      "level": "important",
+      "title": "DAX : neutre \u2192 achat",
+      "text": "score +0.32 \u2192 +0.43. hausse : \u26d4 refus\u00e9 : 10 000 sc\u00e9narios sur 164 situations comparables : 38% gagnants, esp\u00e9rance -0.10% apr\u00e8s frais, pire 5 % -1.49%",
+      "symbol": "^GDAXI"
+    },
+    {
+      "date": "2026-12-28T13:55",
+      "kind": "decision",
+      "level": "important",
+      "title": "Argent m\u00e9tal : neutre \u2192 \u00e9viter / sortir",
+      "text": "score -0.33 \u2192 -0.38. Cassure de canal vote vente (-0.48, poids 27%)",
+      "symbol": "SI=F"
     }
   ],
   "cost_basis": {
@@ -4481,6 +4485,13 @@
       "oracle": 49,
       "performance": 32,
       "intelligence": 40,
+      "risk": 0
+    },
+    {
+      "date": "2026-12-28 13:55",
+      "oracle": 49,
+      "performance": 32,
+      "intelligence": 41,
       "risk": 0
     }
   ],
