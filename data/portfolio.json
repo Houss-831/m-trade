@@ -1005,6 +1005,10 @@
     {
       "date": "2026-12-28T08:55:39",
       "value": 9959.5
+    },
+    {
+      "date": "2026-12-28T11:53:11",
+      "value": 9959.04
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -1035,7 +1039,7 @@
   },
   "troughs": {},
   "breaker": {
-    "drawdown": -0.006381449873182787,
+    "drawdown": -0.006426781980780061,
     "factor": 1.0
   },
   "day": {
@@ -1044,7 +1048,7 @@
     "halted": false
   },
   "risk_budget": {
-    "day_pnl": 5.620315173138806,
+    "day_pnl": 5.165930605920948,
     "max_loss_day": null,
     "budget_left": null,
     "var95": null,
@@ -1055,61 +1059,61 @@
   },
   "last_leader": "donchian",
   "last_stress": 1.0,
-  "thermo_last": 33.2,
+  "thermo_last": 33.3,
   "last_signals": {
     "^FCHI": {
       "action": "NEUTRE",
-      "score": 0.30252973496121477,
-      "rsi": 65.00191063505227,
-      "adx": 19.827382633738157
+      "score": 0.3098032726446703,
+      "rsi": 64.3302447388044,
+      "adx": 19.7314303628456
     },
     "^GDAXI": {
-      "action": "ACHAT",
-      "score": 0.4516254409693833,
-      "rsi": 66.73617043160138,
-      "adx": 19.320123042594233
+      "action": "NEUTRE",
+      "score": 0.3174033382058703,
+      "rsi": 65.20783085834407,
+      "adx": 19.101788817843186
     },
     "^N225": {
       "action": "NEUTRE",
-      "score": 0.11871167181745582,
-      "rsi": 49.95329999476358,
-      "adx": 12.921020454350753
+      "score": 0.08619742634722613,
+      "rsi": 50.38131055662102,
+      "adx": 12.96882196169141
     },
     "BTC-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.44309035246386197,
-      "rsi": 46.17119768624518,
-      "adx": 24.03748799716784
+      "score": -0.4569740517764197,
+      "rsi": 46.10857086884053,
+      "adx": 24.046434685368503
     },
     "ETH-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.38815073679903167,
-      "rsi": 49.162665054047025,
-      "adx": 18.12819979350527
+      "score": -0.39782228519750673,
+      "rsi": 49.074737968175114,
+      "adx": 18.140760805772686
     },
     "SOL-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.5378750519877138,
-      "rsi": 43.78379586849183,
-      "adx": 20.901086664876324
+      "score": -0.5481225844868377,
+      "rsi": 43.74963096358936,
+      "adx": 20.90596736557668
     },
     "GC=F": {
       "action": "NEUTRE",
-      "score": -0.12941409397097944,
-      "rsi": 45.09356436008018,
-      "adx": 9.717631106251057
+      "score": -0.1276326076035436,
+      "rsi": 44.185564280872015,
+      "adx": 9.847345403280794
     },
     "CL=F": {
       "action": "NEUTRE",
-      "score": -0.0961920579349845,
-      "rsi": 50.06169874065099,
-      "adx": 11.670577741034649
+      "score": -0.20003252841880206,
+      "rsi": 51.0201807901648,
+      "adx": 11.80750374810805
     },
     "SI=F": {
-      "action": "\u00c9VITER / SORTIR",
-      "score": -0.355697473578781,
-      "rsi": 45.53153134526171,
-      "adx": 12.4857694750251
+      "action": "NEUTRE",
+      "score": -0.3289204079410312,
+      "rsi": 45.24860103482856,
+      "adx": 12.526188090801266
     }
   },
   "stop_alerted": [
@@ -1120,30 +1124,6 @@
     "^GSPC"
   ],
   "feed": [
-    {
-      "date": "2026-12-20T14:24",
-      "kind": "momentum",
-      "level": "info",
-      "title": "Solana : la conviction renforce",
-      "text": "score -0.43 \u2192 -0.71",
-      "symbol": "SOL-USD"
-    },
-    {
-      "date": "2026-12-20T14:24",
-      "kind": "pattern",
-      "level": "info",
-      "title": "S&P 500 : Trois soldats blancs",
-      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
-      "symbol": "^GSPC"
-    },
-    {
-      "date": "2026-12-20T14:24",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nasdaq : Trois soldats blancs",
-      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
-      "symbol": "^IXIC"
-    },
     {
       "date": "2026-12-20T14:24",
       "kind": "pattern",
@@ -2719,6 +2699,30 @@
       "title": "Le conseil change de m\u00e9thode dominante",
       "text": "Retour \u00e0 la moyenne \u2192 Cassure de canal (27% des voix) : le march\u00e9 change de r\u00e9gime",
       "symbol": null
+    },
+    {
+      "date": "2026-12-28T11:53",
+      "kind": "decision",
+      "level": "attention",
+      "title": "DAX : achat \u2192 neutre",
+      "text": "score +0.45 \u2192 +0.32. Cassure de canal vote achat (+0.56, poids 27%)",
+      "symbol": "^GDAXI"
+    },
+    {
+      "date": "2026-12-28T11:53",
+      "kind": "decision",
+      "level": "attention",
+      "title": "Argent m\u00e9tal : \u00e9viter / sortir \u2192 neutre",
+      "text": "score -0.36 \u2192 -0.33. Cassure de canal vote vente (-0.47, poids 27%)",
+      "symbol": "SI=F"
+    },
+    {
+      "date": "2026-12-28T11:53",
+      "kind": "pattern",
+      "level": "info",
+      "title": "DAX : \u00c9toile filante",
+      "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
+      "symbol": "^GDAXI"
     }
   ],
   "cost_basis": {
@@ -4470,6 +4474,13 @@
       "oracle": 49,
       "performance": 32,
       "intelligence": 41,
+      "risk": 0
+    },
+    {
+      "date": "2026-12-28 11:53",
+      "oracle": 49,
+      "performance": 32,
+      "intelligence": 40,
       "risk": 0
     }
   ],
