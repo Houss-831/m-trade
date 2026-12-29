@@ -1,7 +1,7 @@
 {
-  "cash": 5706.0574104357165,
+  "cash": 4731.747600222156,
   "positions": {
-    "^GSPC": 0.14655613199544792,
+    "^GSPC": 0.2866625342647837,
     "AAPL": 2.3607228626649985,
     "XLV": 4.506718137487032,
     "XLF": 13.952038118865067,
@@ -1025,6 +1025,10 @@
     {
       "date": "2026-12-29T00:00:35",
       "value": 9946.88
+    },
+    {
+      "date": "2026-12-29T02:05:34",
+      "value": 9956.43
     }
   ],
   "reset_from": "data/archive/2026-11-25_1205",
@@ -1055,7 +1059,7 @@
   },
   "troughs": {},
   "breaker": {
-    "drawdown": -0.007640286528453721,
+    "drawdown": -0.006590530538393646,
     "factor": 1.0
   },
   "day": {
@@ -1064,114 +1068,72 @@
     "halted": false
   },
   "risk_budget": {
-    "day_pnl": 0.0,
+    "day_pnl": 10.522187176127773,
     "max_loss_day": null,
     "budget_left": null,
-    "var95": 77.91945746711093,
+    "var95": 47.78769962288021,
     "max_loss_total": null,
     "invest_max": null,
     "halted_day": false,
     "halted_total": false
   },
-  "last_leader": "bollinger",
+  "last_leader": "donchian",
   "last_stress": 1.0,
-  "thermo_last": 33.1,
+  "thermo_last": 33.0,
   "last_signals": {
     "^GSPC": {
       "action": "ACHAT",
-      "score": 0.45666163051078723,
-      "rsi": 62.80146807477813,
-      "adx": 21.521336213132212
+      "score": 0.463113887061733,
+      "rsi": 63.553120770519925,
+      "adx": 21.628715169666755
     },
     "^IXIC": {
       "action": "NEUTRE",
-      "score": 0.2304230801951397,
-      "rsi": 61.89414532642038,
-      "adx": 21.140135776662333
+      "score": 0.25955012716129977,
+      "rsi": 62.50055000868155,
+      "adx": 21.226765016985357
+    },
+    "^N225": {
+      "action": "NEUTRE",
+      "score": 0.10864954125718183,
+      "rsi": 53.53407322308826,
+      "adx": 12.987642312403445
     },
     "BTC-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.49079771442227527,
-      "rsi": 48.04920166675799,
-      "adx": 22.252140028867995
+      "score": -0.4176836782094279,
+      "rsi": 47.823754787418174,
+      "adx": 22.284346725916542
     },
     "ETH-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.4566067471416096,
-      "rsi": 53.07866247492125,
-      "adx": 17.623961729813292
+      "score": -0.368479550955088,
+      "rsi": 52.860928458739195,
+      "adx": 17.592856870358712
     },
     "SOL-USD": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.5635493205535722,
-      "rsi": 47.109256845223115,
-      "adx": 19.514683370065864
+      "score": -0.5019522742906386,
+      "rsi": 46.64695268847852,
+      "adx": 19.580726821029376
     },
     "GC=F": {
       "action": "NEUTRE",
-      "score": -0.11522799571635838,
-      "rsi": 44.2585722291764,
-      "adx": 9.954482828184954
+      "score": -0.08794779936445397,
+      "rsi": 45.045505936049054,
+      "adx": 9.855639682987343
     },
     "CL=F": {
       "action": "NEUTRE",
-      "score": -0.1333915648230368,
-      "rsi": 46.23902705762597,
-      "adx": 11.864966941324377
-    },
-    "XLK": {
-      "action": "NEUTRE",
-      "score": 0.05605276541676855,
-      "rsi": 58.87131138543636,
-      "adx": 17.446749023088472
-    },
-    "XLV": {
-      "action": "ACHAT",
-      "score": 0.4468496018584208,
-      "rsi": 59.780682587112885,
-      "adx": 16.491879199194184
-    },
-    "XLE": {
-      "action": "ACHAT",
-      "score": 0.555462908150438,
-      "rsi": 64.6051824322808,
-      "adx": 22.47068942277438
-    },
-    "XLF": {
-      "action": "ACHAT",
-      "score": 0.35654374925952703,
-      "rsi": 61.57921252623445,
-      "adx": 20.649344938964106
-    },
-    "AAPL": {
-      "action": "ACHAT",
-      "score": 0.5863893204648777,
-      "rsi": 55.464757275764306,
-      "adx": 16.311093659082943
-    },
-    "MSFT": {
-      "action": "NEUTRE",
-      "score": 0.13584233959038375,
-      "rsi": 54.41731922746258,
-      "adx": 17.36685799336502
-    },
-    "NVDA": {
-      "action": "\u00c9VITER / SORTIR",
-      "score": -0.3737839238300466,
-      "rsi": 52.95764130327034,
-      "adx": 15.331955721935095
-    },
-    "IEF": {
-      "action": "ACHAT",
-      "score": 0.6745425126702467,
-      "rsi": 59.635836097518705,
-      "adx": 32.70935656791345
+      "score": -0.12295234259386235,
+      "rsi": 48.30056651786226,
+      "adx": 11.379989587211353
     },
     "SI=F": {
       "action": "\u00c9VITER / SORTIR",
-      "score": -0.47535144610207836,
-      "rsi": 46.27337366092931,
-      "adx": 12.027896335414235
+      "score": -0.4009057270398978,
+      "rsi": 47.024481655140214,
+      "adx": 11.888270525389217
     }
   },
   "stop_alerted": [
@@ -1182,14 +1144,6 @@
     "^GSPC"
   ],
   "feed": [
-    {
-      "date": "2026-12-20T18:30",
-      "kind": "pattern",
-      "level": "info",
-      "title": "Nasdaq : Trois soldats blancs",
-      "text": "Trois fortes bougies vertes successives : les acheteurs prennent le contr\u00f4le. Signal haussier pris en compte par le conseil.",
-      "symbol": "^IXIC"
-    },
     {
       "date": "2026-12-20T18:30",
       "kind": "pattern",
@@ -2781,10 +2735,18 @@
       "title": "Secteur finance US : \u00c9toile filante",
       "text": "Longue m\u00e8che haute apr\u00e8s une hausse : les vendeurs ont rejet\u00e9 les plus hauts. Signal baissier pris en compte par le conseil.",
       "symbol": "XLF"
+    },
+    {
+      "date": "2026-12-29T02:05",
+      "kind": "council",
+      "level": "attention",
+      "title": "Le conseil change de m\u00e9thode dominante",
+      "text": "Retour \u00e0 la moyenne \u2192 Cassure de canal (23% des voix) : le march\u00e9 change de r\u00e9gime",
+      "symbol": null
     }
   ],
   "cost_basis": {
-    "^GSPC": 993.3983858852617,
+    "^GSPC": 1967.7081960988232,
     "AAPL": 763.4253403370635,
     "XLV": 765.1542875360475,
     "XLF": 732.2516558371913,
@@ -4568,6 +4530,13 @@
       "performance": 25,
       "intelligence": 42,
       "risk": 20
+    },
+    {
+      "date": "2026-12-29 02:05",
+      "oracle": 44,
+      "performance": 28,
+      "intelligence": 42,
+      "risk": 21
     }
   ],
   "last_summary": "2026-12-20",
